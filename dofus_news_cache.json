@@ -105,9 +105,9 @@
     "pubDate": "Thu, 02 Jul 2026 18:00:00 GMT"
   },
   "_discord_last_sent": {
-    "url": "https://www.dofus.com/fr/mmorpg/actualites/news/1772475-familier-salar-offert",
-    "title": "Un familier Salar offert !",
-    "pubDate": "Thu, 19 Nov 2026 00:00:00 GMT"
+    "url": "https://www.dofus.com/fr/mmorpg/actualites/news/1773495-ankama-show-time-5-janvier-19-h",
+    "title": "Ankama Show Time : le 5 janvier à 19 h !",
+    "pubDate": "Fri, 18 Dec 2026 00:00:00 GMT"
   },
   "https://www.dofus.com/fr/mmorpg/actualites/news/1771339-zevent-2026-plusieurs-createurs-reunis-chez-ankama": {
     "title": "ZEVENT 2026 : plusieurs créateurs réunis chez Ankama !",
@@ -310,9 +310,9 @@
     "pubDate": "Tue, 03 Nov 2026 00:00:00 GMT"
   },
   "https://www.dofus.com/fr/mmorpg/actualites/news/1772238-saison-ebene-temps-venu-reveler": {
-    "title": "SAISON ÉBÈNE : LE TEMPS EST VENU… DE TOUT VOUS RÉVÉLER !",
-    "description": "SAISON ÉBÈNE : LE TEMPS EST VENU… DE TOUT VOUS RÉVÉLER !",
-    "pubDate": "Tue, 03 Nov 2026 00:00:00 GMT"
+    "title": "",
+    "description": "",
+    "pubDate": "Fri, 18 Dec 2026 00:00:00 GMT"
   },
   "https://www.dofus.com/fr/mmorpg/actualites/news/1772383-ankama-live-annee-acheve-beaute-saison-ebene": {
     "title": "ANKAMA LIVE : L’ANNÉE S’ACHÈVE EN BEAUTÉ AVEC LA SAISON ÉBÈNE !",
@@ -363,5 +363,100 @@
     "title": "Un familier Salar offert !",
     "description": "Un familier Salar offert !",
     "pubDate": "Thu, 19 Nov 2026 00:00:00 GMT"
+  },
+  "https://www.dofus.com/fr/mmorpg/actualites/news/1773495-ankama-show-time-5-janvier-19-h": {
+    "title": "Ankama Show Time : le 5 janvier à 19 h !",
+    "description": "Ankama Show Time : le 5 janvier à 19 h !",
+    "pubDate": "Fri, 18 Dec 2026 00:00:00 GMT"
+  },
+  "https://www.dofus.com/fr/mmorpg/actualites/news/1773553-ankama-live-annee-termine-musique": {
+    "title": "ANKAMA LIVE : UNE ANNÉE QUI SE TERMINE EN MUSIQUE !",
+    "description": "ANKAMA LIVE : UNE ANNÉE QUI SE TERMINE EN MUSIQUE !",
+    "pubDate": "Thu, 17 Dec 2026 00:00:00 GMT"
+  },
+  "https://www.dofus.com/fr/mmorpg/actualites/news/1773330-abonnement-recurrent-sssublime-montilier-offert": {
+    "title": "ABONNEMENT RÉCURRENT : UN SSSUBLIME MONTILIER OFFERT !",
+    "description": "ABONNEMENT RÉCURRENT : UN SSSUBLIME MONTILIER OFFERT !",
+    "pubDate": "Thu, 17 Dec 2026 00:00:00 GMT"
+  },
+  "https://www.dofus.com/fr/mmorpg/actualites/news/1773163-pack-bellaphone-votre-aventure-prend-source": {
+    "title": "PACK BELLAPHONE : VOTRE AVENTURE PREND SA SOURCE ICI !",
+    "description": "PACK BELLAPHONE : VOTRE AVENTURE PREND SA SOURCE ICI !",
+    "pubDate": "Thu, 10 Dec 2026 00:00:00 GMT"
+  },
+  "https://www.dofus.com/fr/mmorpg/actualites/news/1773353-eveil-bellaphones-mise-jour-ligne": {
+    "title": "L’ÉVEIL DES BELLAPHONES : LA MISE À JOUR EST EN LIGNE !",
+    "description": "L’ÉVEIL DES BELLAPHONES : LA MISE À JOUR EST EN LIGNE !",
+    "pubDate": "Tue, 08 Dec 2026 00:00:00 GMT"
+  },
+  "https://www.dofus.com/fr/mmorpg/actualites/news/1773132-compteur-bellaphones": {
+    "title": "LE COMPTEUR DE BELLAPHONES EST LÀ !",
+    "description": "LE COMPTEUR DE BELLAPHONES EST LÀ !",
+    "pubDate": "Tue, 08 Dec 2026 00:00:00 GMT"
+  },
+  "https://www.dofus.com/fr/mmorpg/actualites/news/1773057-packs-sourciers-coule-source": {
+    "title": "PACKS DES SOURCIERS : ÇA COULE DE SOURCE !",
+    "description": "PACKS DES SOURCIERS : ÇA COULE DE SOURCE !",
+    "pubDate": "Tue, 08 Dec 2026 00:00:00 GMT"
+  },
+  "https://www.dofus.com/fr/mmorpg/actualites/news/1773406-eveil-bellaphones-relevez-defi": {
+    "title": "L'ÉVEIL DES BELLAPHONES : RELEVEZ LE DÉFI !",
+    "description": "L'ÉVEIL DES BELLAPHONES : RELEVEZ LE DÉFI !",
+    "pubDate": "Mon, 07 Dec 2026 00:00:00 GMT"
+  },
+  "https://www.dofus.com/fr/mmorpg/actualites/news/1773145-support-ankama-fait-peau-neuve": {
+    "title": "LE SUPPORT ANKAMA FAIT PEAU NEUVE !",
+    "description": "LE SUPPORT ANKAMA FAIT PEAU NEUVE !",
+    "pubDate": "Thu, 03 Dec 2026 00:00:00 GMT"
+  },
+  "https://www.dofus.com/fr/mmorpg/actualites/news/1773118-preparez-eveil-bellaphones": {
+    "title": "PRÉPAREZ-VOUS À L’ÉVEIL DES BELLAPHONES",
+    "description": "PRÉPAREZ-VOUS À L’ÉVEIL DES BELLAPHONES",
+    "pubDate": "Thu, 03 Dec 2026 00:00:00 GMT"
+  },
+  "https://www.dofus.com/fr/mmorpg/actualites/news/1773367-ultime-appel-rendez-7-decembre": {
+    "title": "L'ULTIME APPEL : RENDEZ-VOUS LE 7 DÉCEMBRE !",
+    "description": "L'ULTIME APPEL : RENDEZ-VOUS LE 7 DÉCEMBRE !",
+    "pubDate": "Mon, 30 Nov 2026 00:00:00 GMT"
+  },
+  "https://www.dofus.com/fr/mmorpg/actualites/news/1773211-ankama-launcher-2-ligne": {
+    "title": "ANKAMA LAUNCHER 2 : C’EST EN LIGNE !",
+    "description": "ANKAMA LAUNCHER 2 : C’EST EN LIGNE !",
+    "pubDate": "Mon, 30 Nov 2026 00:00:00 GMT"
+  },
+  "https://www.dofus.com/fr/mmorpg/actualites/news/1773177-calendrier-avent-24-cadeaux-patienter-noel": {
+    "title": "CALENDRIER DE L’AVENT : 24 CADEAUX POUR PATIENTER JUSQU’À NOËL !",
+    "description": "CALENDRIER DE L’AVENT : 24 CADEAUX POUR PATIENTER JUSQU’À NOËL !",
+    "pubDate": "Mon, 30 Nov 2026 00:00:00 GMT"
+  },
+  "https://www.dofus.com/fr/mmorpg/actualites/news/1773141-jeton-premium-ebene-attend-boutiques": {
+    "title": "UN JETON PREMIUM ÉBÈNE VOUS ATTEND DANS NOS BOUTIQUES !",
+    "description": "UN JETON PREMIUM ÉBÈNE VOUS ATTEND DANS NOS BOUTIQUES !",
+    "pubDate": "Mon, 30 Nov 2026 00:00:00 GMT"
+  },
+  "https://www.dofus.com/fr/mmorpg/actualites/news/1773283-votre-destination-vacances-ile-nowel": {
+    "title": "VOTRE DESTINATION DE VACANCES : L’ÎLE DE NOWEL !",
+    "description": "VOTRE DESTINATION DE VACANCES : L’ÎLE DE NOWEL !",
+    "pubDate": "Fri, 27 Nov 2026 00:00:00 GMT"
+  },
+  "https://www.dofus.com/fr/mmorpg/actualites/news/1772820-black-friday-offres-genereuses": {
+    "title": "BLACK FRIDAY : DES OFFRES GÉNÉREUSES !",
+    "description": "BLACK FRIDAY : DES OFFRES GÉNÉREUSES !",
+    "pubDate": "Fri, 27 Nov 2026 00:00:00 GMT"
+  },
+  "https://www.dofus.com/fr/mmorpg/actualites/news/1772580-calendrier-avent-656-presentation": {
+    "title": "CALENDRIER DE L'AVENT 656 : PRÉSENTATION",
+    "description": "CALENDRIER DE L'AVENT 656 : PRÉSENTATION",
+    "pubDate": "Thu, 26 Nov 2026 00:00:00 GMT"
+  },
+  "https://www.dofus.com/fr/mmorpg/actualites/news/1772463-faites-bond-temps-pack-prehistorique": {
+    "title": "FAITES UN BOND DANS LE TEMPS AVEC LE PACK PRÉHISTORIQUE !",
+    "description": "FAITES UN BOND DANS LE TEMPS AVEC LE PACK PRÉHISTORIQUE !",
+    "pubDate": "Thu, 26 Nov 2026 00:00:00 GMT"
+  },
+  "https://www.dofus.com/fr/mmorpg/actualites/news/1773112-retrouvez-ankama-shop-hivernal-festival-annecy": {
+    "title": "RETROUVEZ ANKAMA SHOP À L’HIVERNAL FESTIVAL D’ANNECY !",
+    "description": "RETROUVEZ ANKAMA SHOP À L’HIVERNAL FESTIVAL D’ANNECY !",
+    "pubDate": "Tue, 24 Nov 2026 00:00:00 GMT"
   }
 }
