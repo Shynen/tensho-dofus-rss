@@ -105,9 +105,9 @@
     "pubDate": "Thu, 02 Jul 2026 18:00:00 GMT"
   },
   "_discord_last_sent": {
-    "url": "https://www.dofus.com/fr/mmorpg/actualites/news/1773506-saison-ebene-fois-vraiment-fin",
-    "title": "Saison Ébène : cette fois, c’est vraiment la fin...",
-    "pubDate": "Mon, 28 Dec 2026 00:00:00 GMT"
+    "url": "https://www.dofus.com/fr/mmorpg/actualites/news/1773436-dofus-cap-2027",
+    "title": "DOFUS : cap sur 2027 !",
+    "pubDate": "Fri, 01 Jan 2027 00:00:00 GMT"
   },
   "https://www.dofus.com/fr/mmorpg/actualites/news/1771339-zevent-2026-plusieurs-createurs-reunis-chez-ankama": {
     "title": "ZEVENT 2026 : plusieurs créateurs réunis chez Ankama !",
@@ -312,7 +312,7 @@
   "https://www.dofus.com/fr/mmorpg/actualites/news/1772238-saison-ebene-temps-venu-reveler": {
     "title": "",
     "description": "",
-    "pubDate": "Mon, 28 Dec 2026 00:00:00 GMT"
+    "pubDate": "Fri, 01 Jan 2027 00:00:00 GMT"
   },
   "https://www.dofus.com/fr/mmorpg/actualites/news/1772383-ankama-live-annee-acheve-beaute-saison-ebene": {
     "title": "ANKAMA LIVE : L’ANNÉE S’ACHÈVE EN BEAUTÉ AVEC LA SAISON ÉBÈNE !",
@@ -460,13 +460,23 @@
     "pubDate": "Tue, 24 Nov 2026 00:00:00 GMT"
   },
   "https://www.dofus.com/fr/mmorpg/actualites/news/1773506-saison-ebene-fois-vraiment-fin": {
-    "title": "Saison Ébène : cette fois, c’est vraiment la fin...",
-    "description": "Saison Ébène : cette fois, c’est vraiment la fin...",
+    "title": "SAISON ÉBÈNE : CETTE FOIS, C’EST VRAIMENT LA FIN...",
+    "description": "SAISON ÉBÈNE : CETTE FOIS, C’EST VRAIMENT LA FIN...",
     "pubDate": "Mon, 28 Dec 2026 00:00:00 GMT"
   },
   "https://www.dofus.com/fr/mmorpg/actualites/news/1773442-pack-celebration-mettre-plein-vue": {
     "title": "PACK CÉLÉBRATION : POUR EN METTRE PLEIN LA VUE !",
     "description": "PACK CÉLÉBRATION : POUR EN METTRE PLEIN LA VUE !",
     "pubDate": "Thu, 24 Dec 2026 00:00:00 GMT"
+  },
+  "https://www.dofus.com/fr/mmorpg/actualites/news/1773436-dofus-cap-2027": {
+    "title": "DOFUS : cap sur 2027 !",
+    "description": "DOFUS : cap sur 2027 !",
+    "pubDate": "Fri, 01 Jan 2027 00:00:00 GMT"
+  },
+  "https://www.dofus.com/fr/mmorpg/actualites/news/1773587-game-crowns-nouvelle-saison": {
+    "title": "GAME OF CROWNS : NOUVELLE SAISON !",
+    "description": "GAME OF CROWNS : NOUVELLE SAISON !",
+    "pubDate": "Wed, 30 Dec 2026 00:00:00 GMT"
   }
 }

@@ -4,5 +4,12 @@
     <title>DOFUS — Actualités</title>
     <link>https://www.dofus.com/fr/mmorpg/actualites/news</link>
     <description>Dernière actualité officielle française de DOFUS.</description>
+    <item>
+      <title>DOFUS : cap sur 2027 !</title>
+      <link>https://www.dofus.com/fr/mmorpg/actualites/news/1773436-dofus-cap-2027</link>
+      <guid isPermaLink="true">https://www.dofus.com/fr/mmorpg/actualites/news/1773436-dofus-cap-2027</guid>
+      <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate>
+      <description>DOFUS : cap sur 2027 !</description>
+    </item>
   </channel>
 </rss>
